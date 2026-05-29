@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大鹏半岛 · 海岸轻奢两日 | Coastal Journal</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&amp;family=Noto+Serif+SC:wght@300;400;500;600;700&amp;family=Noto+Sans+SC:wght@200;300;400;500;600&amp;family=Italianno&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css">
+<link rel="stylesheet" href="./style.css">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'ink':   { 900:'#0B1B2E', 800:'#102A47', 700:'#1B3A5C', 600:'#2A547E', 500:'#4A7BA8' },
+          'cream': { 50:'#F7F2E8', 100:'#EFE7D5', 200:'#E5D9BF', 300:'#C9B68C' },
+          'gold':       '#B8965A',
+          'gold-light': '#D4B47C',
+          'gold-dark':  '#8C6E3A'
+        },
+        fontFamily: {
+          'serif-cn':['"Noto Serif SC"','serif'],
+          'sans-cn': ['"Noto Sans SC"','sans-serif'],
+          'serif-en':['"Cormorant Garamond"','serif'],
+          'script':  ['"Italianno"','cursive']
+        }
+      }
+    }
+  }
+</script>
+</head>
+<body>
+
+<!-- =============== PAGE ① · DAY 1 =============== -->
+<section class="page day-one">
+
+  <!-- LEFT · HERO -->
+  <aside class="hero-side flex flex-col">
+    <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600&q=80')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-frame"></div>
+
+    <!-- top -->
+    <div class="relative z-10 px-9 pt-8 flex items-center justify-between text-cream-50">
+      <div class="flex items-center gap-2.5">
+        <i class="ri-compass-3-line text-base text-gold-light"></i>
+        <span class="font-serif-en tracking-[0.35em] text-[10px]">COASTAL · JOURNAL</span>
+      </div>
+      <span class="font-serif-en text-[10px] tracking-[0.35em] opacity-70">N° 01</span>
+    </div>
+
+    <!-- center -->
+    <div class="relative z-10 flex-1 flex flex-col justify-center px-10 lg:px-12">
+      <p class="script text-gold-light text-5xl mb-1 leading-none">Whispers of the Sea</p>
+      <div class="gold-line my-4"></div>
+      <h1 class="font-serif-cn text-cream-50 text-[40px] leading-tight font-light tracking-wide">
+        大鹏 · <span class="text-gold-light">西涌</span>
+      </h1>
+      <h2 class="font-serif-cn text-cream-50/80 text-sm font-light mt-3 tracking-[0.45em]">
+        追 日 出 · 海 岸 慢 旅
+      </h2>
+      <p class="text-cream-50/65 mt-6 text-[11.5px] leading-loose tracking-wider font-light max-w-sm">
+        以城市的边界为起点，循着海风、晨光与潮汐，<br>
+        在深圳最东端，让时间慢下来——<br>
+        一场关于光、水与寂静的私享旅程。
+      </p>
+
+      <div class="mt-8 flex items-center gap-7 text-cream-50">
+        <div class="hero-stat"><div class="num">05:39</div><div class="lbl">SUNRISE</div></div>
+        <div class="w-px h-9 bg-cream-50/25"></div>
+        <div class="hero-stat"><div class="num">N°4</div><div class="lbl">XICHONG</div></div>
+        <div class="w-px h-9 bg-cream-50/25"></div>
+        <div class="hero-stat"><div class="num">1N</div><div class="lbl">SEASIDE</div></div>
+      </div>
+    </div>
+
+    <!-- bottom -->
+    <div class="relative z-10 px-9 pb-7 flex items-center justify-between text-cream-50/55 text-[9.5px] tracking-[0.35em]">
+      <span>SHENZHEN · 深 圳</span>
+      <span>2D / 1N</span>
+    </div>
+  </aside>
+
+  <!-- RIGHT · ITINERARY -->
+  <main class="content-side right-page">
+
+    <!-- masthead -->
+    <header class="flex items-end justify-between mb-5 pb-4 border-b border-ink-900/10">
+      <div class="flex items-baseline gap-4">
+        <span class="serif-num text-[78px] leading-none text-ink-900/12 font-light">01</span>
+        <div>
+          <p class="script text-gold text-3xl leading-none">Sunrise</p>
+          <p class="text-[10px] tracking-[0.4em] text-ink-700 mt-1.5">DAY ONE · 追 日 出</p>
+        </div>
+      </div>
+      <div class="hidden md:flex items-center gap-2 text-[10px] tracking-[0.35em] text-ink-700/60">
+        <i class="ri-sun-line text-gold"></i><span>GOLDEN · 05:39</span>
+      </div>
+    </header>
+
+    <!-- lead -->
+    <h3 class="font-serif-cn text-[19px] font-light text-ink-900 leading-snug mb-1.5">
+      从黎明前的港口出发，与 <span class="text-gold">5:39</span> 的海上日出相遇。
+    </h3>
+    <p class="text-ink-700/65 text-[11.5px] leading-relaxed mb-5">
+      西涌四号沙滩坐拥正东无遮挡海平线，朝霞自海面升起，是这场两日海岸之旅最浪漫的开场。
+    </p>
+
+    <!-- timeline -->
+    <div class="tl">
+      <div class="tl-item">
+        <div class="tl-time">02:00</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-moon-clear-line"></i>市区出发 · 星夜公路</div>
+          <p class="tl-desc">夜色未褪，循东部沿海高速直插半岛。<span class="tl-tag">提前加满油</span></p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">03:00</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-ship-2-line"></i>盐田港夜景小驻</div>
+          <p class="tl-desc">远眺集装箱码头灯火，工业之美如另一种深圳，停留约 20 分钟。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">05:00</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-sun-foggy-line"></i>抵达西涌四号沙滩</div>
+          <p class="tl-desc">海风微凉、候日时分，建议薄外套与轻毯静待天光。</p>
+        </div>
+      </div>
+      <div class="tl-item gold">
+        <div class="tl-time">05:39</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-sun-line"></i>海上日出 · 至高时刻</div>
+          <p class="tl-desc">正东无遮挡，金光自海平面铺洒而出。<span class="tl-tag">长焦 + 三脚架</span></p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">06:30</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-hotel-bed-line"></i>入住沙滩民宿 · 补眠</div>
+          <p class="tl-desc">海浪伴眠的清晨补觉，选择步行可达沙滩、停车便利的精品民宿。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">14:30</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-walk-line"></i>沙滩漫步 · 1—4 号连通</div>
+          <p class="tl-desc">沿海岸赤足踏浪，是一段不需言语的午后。</p>
+        </div>
+      </div>
+      <div class="tl-item gold">
+        <div class="tl-time">17:30</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-sun-cloudy-line"></i>天文台栈道 · 侧海晚霞</div>
+          <p class="tl-desc">霞光将山海染成琥珀色。<span class="tl-tag">黄金 30 分钟</span></p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">19:00</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-restaurant-2-line"></i>当日渔获 · 海鲜晚宴</div>
+          <p class="tl-desc">皮皮虾、清蒸石斑、白灼濑尿虾——海的味道如约而至，留宿西涌。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- tips -->
+    <div class="tip-strip mt-4">
+      <div class="flex items-center gap-2.5 mb-2">
+        <div class="w-5 h-px bg-gold"></div>
+        <span class="font-serif-en text-gold tracking-[0.3em] text-[9.5px]">TRAVEL TIPS</span>
+        <span class="font-serif-cn text-ink-900 text-[12px] tracking-wider">追日出 · 私享攻略</span>
+      </div>
+      <ul>
+        <li>沿海昼夜温差大，薄外套 + 防风披肩。</li>
+        <li>四号沙滩需公众号提前预约入园。</li>
+        <li>日出前 30 分钟到位，留足取景时间。</li>
+        <li>CPL 偏振镜 + 长焦压缩海平面。</li>
+      </ul>
+    </div>
+
+    <span class="page-num right">— Ⅰ —</span>
+  </main>
+</section>
+
+<!-- divider -->
+<div class="page-divider"></div>
+
+<!-- =============== PAGE ② · DAY 2 =============== -->
+<section class="page day-two">
+
+  <!-- LEFT · ITINERARY -->
+  <main class="content-side">
+
+    <header class="flex items-end justify-between mb-5 pb-4 border-b border-ink-900/10">
+      <div class="flex items-baseline gap-4">
+        <span class="serif-num text-[78px] leading-none text-ink-900/12 font-light">02</span>
+        <div>
+          <p class="script text-gold text-3xl leading-none">Cliff &amp; Sea</p>
+          <p class="text-[10px] tracking-[0.4em] text-ink-700 mt-1.5">DAY TWO · 玻 璃 海</p>
+        </div>
+      </div>
+      <div class="hidden md:flex items-center gap-2 text-[10px] tracking-[0.35em] text-ink-700/60">
+        <i class="ri-compass-3-line text-gold"></i><span>270° · CLIFF</span>
+      </div>
+    </header>
+
+    <h3 class="font-serif-cn text-[19px] font-light text-ink-900 leading-snug mb-1.5">
+      清澈如绸的桔钓沙，蜿蜒至 <span class="text-gold">鹿嘴</span> 270° 辽阔海平面。
+    </h3>
+    <p class="text-ink-700/65 text-[11.5px] leading-relaxed mb-5">
+      杨梅坑至鹿嘴被誉为「中国最美海岸线之一」；三座观景台层层递进，为旅程画上诗意句点。
+    </p>
+
+    <div class="tl">
+      <div class="tl-item">
+        <div class="tl-time">12:00</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-roadster-line"></i>从西涌民宿出发</div>
+          <p class="tl-desc">沿海岸线向北约 30 分钟车程，抵达桔钓沙。</p>
+        </div>
+      </div>
+      <div class="tl-item gold">
+        <div class="tl-time">12:30</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-water-flash-line"></i>桔钓沙 · 玻璃海</div>
+          <p class="tl-desc">深圳少有的清澈海域，浅水透亮如玻璃。<span class="tl-tag">免费开放</span></p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">13:30</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-bike-line"></i>杨梅坑租单车 · 鹿嘴大道</div>
+          <p class="tl-desc">沿「中国最美海岸线」骑行，海风扑面。<span class="tl-tag">30~50 元</span></p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">14:00</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-map-pin-2-line"></i>抵达鹿嘴山庄 · 人鱼洞</div>
+          <p class="tl-desc">先探访《美人鱼》取景地，再循悬崖栈道而上。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">14:25</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-telescope-line"></i>一号 / 二号观景台</div>
+          <p class="tl-desc">栈道贴海而行，海景层层展开，浪声声入耳。</p>
+        </div>
+      </div>
+      <div class="tl-item gold">
+        <div class="tl-time">16:10</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-compass-discover-line"></i>三号观景台 · 270° 环海</div>
+          <p class="tl-desc">三面环海，整段栈道最值得停留之处。<span class="tl-tag">25 分钟</span></p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">17:50</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-pin-distance-line"></i>原路返回 · 杨梅坑还车</div>
+          <p class="tl-desc">最后一次回望大海，将海岸的味道封存。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">18:00</div>
+        <div class="tl-content">
+          <div class="tl-title"><i class="ri-home-4-line"></i>沿海高速 · 返程市区</div>
+          <p class="tl-desc">余晖渐淡，海岸的余韵留在记忆深处。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- stats -->
+    <div class="stat-row mt-4">
+      <div class="stat-pill"><i class="ri-sun-line"></i><div class="num">05:39</div><div class="lbl">SUNRISE</div></div>
+      <div class="stat-pill"><i class="ri-footprint-line"></i><div class="num">4 段</div><div class="lbl">BEACH</div></div>
+      <div class="stat-pill"><i class="ri-compass-3-line"></i><div class="num">270°</div><div class="lbl">CLIFF</div></div>
+      <div class="stat-pill"><i class="ri-bike-line"></i><div class="num">~6km</div><div class="lbl">RIDE</div></div>
+    </div>
+
+    <!-- tips -->
+    <div class="tip-strip mt-3">
+      <div class="flex items-center gap-2.5 mb-2">
+        <div class="w-5 h-px bg-gold"></div>
+        <span class="font-serif-en text-gold tracking-[0.3em] text-[9.5px]">TRAVEL TIPS</span>
+        <span class="font-serif-cn text-ink-900 text-[12px] tracking-wider">玻璃海 · 鹿嘴攻略</span>
+      </div>
+      <ul>
+        <li>鹿嘴山庄门票约 50 元，建议线上购票。</li>
+        <li>悬崖栈道较陡，防滑运动鞋 + 轻装。</li>
+        <li>桔钓沙紫外线强，防晒霜与遮阳帽必备。</li>
+        <li>错峰返程：18:00 前出发避周末晚高峰。</li>
+      </ul>
+    </div>
+
+    <!-- footer signature -->
+    <div class="mt-3 pt-3 border-t border-ink-900/10 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <i class="ri-anchor-line text-gold text-sm"></i>
+        <p class="script text-gold text-xl leading-none">À Bientôt, Mer</p>
+      </div>
+      <p class="text-[9.5px] tracking-[0.3em] text-ink-700/55">由 <a href="https://with.woa.com/" style="color:#8A2BE2;" target="_blank">With</a> 通过自然语言生成</p>
+    </div>
+
+    <span class="page-num left">— Ⅱ —</span>
+  </main>
+
+  <!-- RIGHT · HERO -->
+  <aside class="hero-side flex flex-col">
+    <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?w=1600&q=80')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-frame"></div>
+
+    <div class="relative z-10 px-9 pt-8 flex items-center justify-between text-cream-50">
+      <span class="font-serif-en text-[10px] tracking-[0.35em] opacity-70">N° 02</span>
+      <div class="flex items-center gap-2.5">
+        <span class="font-serif-en tracking-[0.35em] text-[10px]">CRYSTAL · COAST</span>
+        <i class="ri-anchor-line text-base text-gold-light"></i>
+      </div>
+    </div>
+
+    <div class="relative z-10 flex-1 flex flex-col justify-center px-10 lg:px-12">
+      <p class="script text-gold-light text-5xl mb-1 leading-none">Crystal Coast</p>
+      <div class="gold-line my-4"></div>
+      <h1 class="font-serif-cn text-cream-50 text-[40px] leading-tight font-light tracking-wide">
+        玻璃海 · <span class="text-gold-light">鹿嘴</span>
+      </h1>
+      <h2 class="font-serif-cn text-cream-50/80 text-sm font-light mt-3 tracking-[0.45em]">
+        悬 崖 · 270° 环 海
+      </h2>
+      <p class="text-cream-50/65 mt-6 text-[11.5px] leading-loose tracking-wider font-light max-w-sm">
+        从西涌的轻柔，到鹿嘴的壮阔；<br>
+        踏浪桔钓沙、骑行鹿嘴大道、登临三座观景台，<br>
+        以一段悬崖之路，画上诗意句点。
+      </p>
+
+      <!-- thumbs -->
+      <div class="thumb-row mt-7">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800&q=80" alt="桔钓沙">
+          <div class="thumb-mask"><span>桔钓沙</span></div>
+        </div>
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1471922694854-ff1b63b20054?w=800&q=80" alt="鹿嘴">
+          <div class="thumb-mask"><span>鹿嘴 · 悬崖</span></div>
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-center gap-7 text-cream-50">
+        <div class="hero-stat"><div class="num">Ⅲ</div><div class="lbl">LOOKOUTS</div></div>
+        <div class="w-px h-8 bg-cream-50/25"></div>
+        <div class="hero-stat"><div class="num">~6km</div><div class="lbl">CYCLING</div></div>
+        <div class="w-px h-8 bg-cream-50/25"></div>
+        <div class="hero-stat"><div class="num">270°</div><div class="lbl">SEA VIEW</div></div>
+      </div>
+    </div>
+
+    <div class="relative z-10 px-9 pb-7 flex items-center justify-between text-cream-50/55 text-[9.5px] tracking-[0.35em]">
+      <span>END OF THE COAST</span>
+      <span>DAPENG · XICHONG</span>
+    </div>
+  </aside>
+
+</section>
+
+</body>
+</html>
